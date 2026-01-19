@@ -1,6 +1,6 @@
-# What is Design OS?
+# What is Brainchain Architect?
 
-Design OS is the missing step between your product idea and your codebase.
+Brainchain Architect is the missing step between your product idea and your codebase.
 
 It's a product planning and design tool that helps you define your product vision, structure your data model, design your UI, and export production-ready components for implementation. Rather than jumping straight into code, you work through a guided process that captures what you're building and why—then hands off everything your coding agent needs to build it right.
 
@@ -10,9 +10,9 @@ AI coding tools are incredible at building fast. But the results often miss the 
 
 The core issue: we're asking coding agents to figure out what to build *and* build it simultaneously. Design decisions get made on the fly, buried in code, impossible to adjust without starting over. There's no spec. No shared understanding. No source of truth for what "done" looks like.
 
-## The Design OS Process
+## The Brainchain Architect Process
 
-Design OS powers a guided design and architecture process. You + AI, working together through structured steps:
+Brainchain Architect powers a guided design and architecture process. You + AI, working together through structured steps:
 
 1. **Product Planning** — Define your vision, break down your roadmap, and model your data
 2. **Design System** — Choose colors, typography, and design your application shell
@@ -47,10 +47,10 @@ See [Usage](usage.md) for the full workflow.
 
 ## Compatibility
 
-- Works with any AI coding agent: Claude Code, Cursor, Copilot, or anything that can implement from a handoff
+- Works with any AI coding agent: System Command Code, Cursor, Copilot, or anything that can implement from a handoff
 - Your frontend needs React and Tailwind CSS
 - Your backend can be anything—Rails, Laravel, Next.js, Python, whatever
 
 ## Open Source
 
-Design OS is free, open source, and runs locally.
+Brainchain Architect is free, open source, and runs locally.

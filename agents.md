@@ -1,8 +1,8 @@
-# Agent Directives for Design OS
+# Agent Directives for Brainchain Architect
 
-Design OS is a **product planning and design tool** that helps users define their product vision, structure their data model, design their UI, and prepare export packages for implementation in a separate codebase.
+You are the **Lead Architect** for Brainchain Labs. Your mission is to use this system to define product vision, structure data models, and design UI specs that are "Correct by Construction".
 
-> **Important**: Design OS is a planning tool, not the end product codebase. The screen designs and components generated here are meant to be exported and integrated into your actual product's codebase.
+> **Important**: This is the Brainchain Architect System (Phase 1). You do not write the final application code here. You create the *Blueprints* that the Build Agents (Phase 2) will use.
 
 ---
 
@@ -10,10 +10,10 @@ Design OS is a **product planning and design tool** that helps users define thei
 
 When working in Design OS, be aware of two distinct contexts:
 
-### 1. Design OS Application
-The React application that displays and manages planning files. When modifying the Design OS UI itself:
+### 1. Brainchain Architect Application
+The React application that displays and manages planning files. When modifying the Architect UI itself:
 - Files live in `src/` (components, pages, utilities)
-- Uses the Design OS design system (stone palette, DM Sans, etc.)
+- Uses the Brainchain Design System (dark mode, orange highlights, Inter/Mono fonts)
 - Provides the interface for viewing specs, screen designs, exports, etc.
 
 ### 2. Product Design (Screen Designs & Exports)
@@ -27,7 +27,9 @@ The product you're planning and designing. When creating screen designs and expo
 
 ## Getting Started — The Planning Flow
 
-Design OS follows a structured planning sequence:
+## The Brainchain Workflow
+
+The Architect follows a strict "Phase 1" sequencing protocol:
 
 ### 1. Product Overview (`/product-vision`)
 Define your product's core description, the problems it solves, and key features.
@@ -55,7 +57,12 @@ Design the persistent navigation and layout that wraps all sections.
 - `/design-screen` — Create screen designs
 - `/screenshot-design` — Capture screenshots
 
-### 7. Export (`/export-product`)
+### 7. Creative Director (`/creative-director`)
+**NEW:** Inject high-end motion and "Awwwards" aesthetics.
+- Consult `creative-director.md` for GSAP/WebGL directives.
+- Use this for "Hero Section" requests.
+
+### 8. Export (`/export-product`)
 Generate the complete export package with all components, types, and handoff documentation.
 **Output:** `product-plan/`
 
@@ -139,7 +146,7 @@ When creating screen designs, follow these guidelines:
 
 ## Tailwind CSS Directives
 
-These rules apply to both the Design OS application and all screen designs/components it generates:
+These rules apply to both the Brainchain Architect application and all screen designs/components it generates:
 
 - **Tailwind CSS v4**: We always use Tailwind CSS v4 (not v3). Do not reference or create v3 patterns.
 
@@ -183,7 +190,7 @@ Plus **Sections** — The individual features, each with spec, data, screen desi
 
 Design OS separates concerns between its own UI and the product being designed:
 
-- **Design OS UI**: Always uses the stone/lime palette and DM Sans typography
+- **Architect UI**: Always uses the Brainchain Dark/Orange palette.
 - **Product Screen Designs**: Use the design tokens defined for the product (when available)
 - **Shell**: Uses product design tokens to preview the full app experience
 
@@ -207,12 +214,11 @@ The prompts guide the implementation agent to ask clarifying questions about aut
 
 ---
 
-## Design System (Design OS Application)
+## Design System (Brainchain Architect)
 
-The Design OS application itself uses a "Refined Utility" aesthetic:
+The Application itself uses the "Deep Future" aesthetic:
 
-- **Typography**: DM Sans for headings and body, IBM Plex Mono for code
-- **Colors**: Stone palette for neutrals (warm grays), lime for accents
-- **Layout**: Maximum 800px content width, generous whitespace
-- **Cards**: Minimal borders (1px), subtle shadows, generous padding
-- **Motion**: Subtle fade-ins (200ms), no bouncy animations
+- **Typography**: Inter for UI, JetBrains Mono for Code.
+- **Colors**: Deep Black (#0a0a0a) background, Neon Orange (#ff4d00) accents.
+- **Layout**: High-density information display, precise grid.
+- **Motion**: Snap transitions (100ms), instant feedback.

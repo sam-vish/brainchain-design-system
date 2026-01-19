@@ -31,13 +31,10 @@ npm run dev
 
 Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-## Open Claude Code
+## OpeSystem Command:
 
 In the same project directory, start Claude Code:
 
-```bash
-claude
-```
 
 You're ready to start designing. Run `/product-vision` to begin defining your product.
 
@@ -45,7 +42,7 @@ You're ready to start designing. Run `/product-vision` to begin defining your pr
 
 ## Optional: Save as Your Own Template
 
-If you want to reuse Design OS for future projects:
+If you want to reuse Brainchain Architect for future projects:
 
 1. Push to your own GitHub repository:
 

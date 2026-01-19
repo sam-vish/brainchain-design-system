@@ -16,55 +16,55 @@ const config: Record<EmptyStateType, {
   overview: {
     icon: FileText,
     title: 'No product defined yet',
-    command: '/product-vision',
+    command: '@product-vision',
     description: 'Define your product vision, key problems, and features',
   },
   roadmap: {
     icon: Map,
     title: 'No roadmap defined yet',
-    command: '/product-roadmap',
+    command: '@product-roadmap',
     description: 'Break down your product into development sections',
   },
   spec: {
     icon: ClipboardList,
     title: 'No specification defined yet',
-    command: '/shape-section',
+    command: '@shape-section',
     description: 'Define the user flows and UI requirements',
   },
   data: {
     icon: Database,
     title: 'No sample data generated yet',
-    command: '/sample-data',
+    command: '@sample-data',
     description: 'Create realistic sample data for screen designs',
   },
   'screen-designs': {
     icon: Layout,
     title: 'No screen designs created yet',
-    command: '/design-screen',
+    command: '@design-screen',
     description: 'Create screen designs for this section',
   },
   'data-model': {
     icon: Boxes,
     title: 'No data model defined yet',
-    command: '/data-model',
+    command: '@data-model',
     description: 'Define the core entities and relationships',
   },
   'design-system': {
     icon: Palette,
     title: 'No design tokens defined yet',
-    command: '/design-tokens',
+    command: '@design-tokens',
     description: 'Choose colors and typography for your product',
   },
   shell: {
     icon: PanelLeft,
     title: 'No application shell designed yet',
-    command: '/design-shell',
+    command: '@design-shell',
     description: 'Design the navigation and layout',
   },
   export: {
     icon: Package,
     title: 'Ready to export',
-    command: '/export-product',
+    command: '@export-product',
     description: 'Generate the complete handoff package',
   },
 }
@@ -87,7 +87,7 @@ export function EmptyState({ type }: EmptyStateProps) {
           </p>
           <div className="bg-stone-100 dark:bg-stone-800 rounded-md px-4 py-2.5 w-full">
             <p className="text-xs text-stone-500 dark:text-stone-400 mb-0.5">
-              Run in Claude Code:
+              Agent Context:
             </p>
             <code className="text-sm font-mono text-stone-700 dark:text-stone-300">
               {command}
